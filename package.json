@@ -1,0 +1,9 @@
+{
+  "name": "ai-trip",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "install:skills": "node install_skills.js"
+  }
+}
